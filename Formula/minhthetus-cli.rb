@@ -1,8 +1,8 @@
 class MinhthetusCli < Formula
   desc "A professional, high-performance CLI for developer productivity"
   homepage "https://github.com/MinhTuLeHoang/minhthetus-cli"
-  url "https://github.com/MinhTuLeHoang/minhthetus-cli/archive/refs/tags/v1.15.0.tar.gz"
-  sha256 "cfeead35a27f753d7abac5c073d58258b3f1c7b1c0fb7cdecfb7dfe8e91c5ed8"
+  url "https://github.com/MinhTuLeHoang/minhthetus-cli/archive/refs/tags/v1.15.1.tar.gz"
+  sha256 "1daa750d23dd512b497bfbea31725e42bcaf975be6b047b470a8bfb457f8ce4c"
   license "ISC"
 
   depends_on "go" => :build
