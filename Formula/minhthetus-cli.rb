@@ -1,23 +1,23 @@
 class MinhthetusCli < Formula
   desc "A professional, high-performance CLI for developer productivity"
   homepage "https://github.com/MinhTuLeHoang/minhthetus-cli"
-  version "1.17.3"
+  version "1.18.0"
   license "ISC"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/MinhTuLeHoang/minhthetus-cli/releases/download/v#{version}/minhthetus-cli-darwin-arm64.tar.gz"
-      sha256 "44733308f9a31313c014707d3a7cea8a97b7f2924d1219beef339fb99798e9b5"
+      sha256 "899a84aeba5fac1c21a77a19cd120dea61496fc06757fc9a1b0ffc7c5db58bf2"
     else
       url "https://github.com/MinhTuLeHoang/minhthetus-cli/releases/download/v#{version}/minhthetus-cli-darwin-amd64.tar.gz"
-      sha256 "bd58486fbc31199381a4ec51b6eceb5799a46ec9b9b329e635bd4d80c04e47db"
+      sha256 "369d9d4c86197dd74f9b9e9742b8a39de334c3fe9612c628e93d89cbfccaaa0e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/MinhTuLeHoang/minhthetus-cli/releases/download/v#{version}/minhthetus-cli-linux-amd64.tar.gz"
-      sha256 "d7a4acf7ff29a14628255560da1d3174dfafc228f9231275a79c35feb9b8a9fe"
+      sha256 "adbdcece54e6d36d9c29d7132e2e4764e305926e12bcde12a3f911eac7d5c66b"
     end
   end
 
